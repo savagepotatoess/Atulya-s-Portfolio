@@ -449,6 +449,13 @@ export default function AdminDashboard({
                          <Upload size={16} /> Upload
                        </button>
                     </div>
+                    <input 
+                      type="file" 
+                      ref={fileInputRef} 
+                      className="hidden" 
+                      accept="image/*"
+                      onChange={handleFileChange}
+                    />
                   </div>
                 </div>
 
