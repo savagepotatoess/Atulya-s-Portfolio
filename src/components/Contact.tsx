@@ -37,13 +37,13 @@ export default function Contact() {
                 <div className="p-3 bg-white/5 rounded-xl border border-white/10 text-white">
                   <Mail size={18} />
                 </div>
-                <p className="text-sm text-ink-dim">atulyajha.at@gmail.com</p>
+                <p className="text-sm text-ink-dim">atulya.jha@example.com</p>
               </div>
               <div className="flex items-center gap-4">
                 <div className="p-3 bg-white/5 rounded-xl border border-white/10 text-white">
                   <MapPin size={18} />
                 </div>
-                <p className="text-sm text-ink-dim">Dehradun, India</p>
+                <p className="text-sm text-ink-dim">Mumbai, India</p>
               </div>
             </div>
 

@@ -4,9 +4,9 @@ import { Award, Briefcase, Camera, Heart } from 'lucide-react';
 export default function About({ artistImage }: { artistImage: string }) {
   const stats = [
     { label: 'Pro Projects', value: '10+', icon: Briefcase },
-    { label: 'Exhibitions', value: '4', icon: Award },
-    { label: 'Years Experience', value: '2', icon: Camera },
-    { label: 'Awards Won', value: '3', icon: Heart },
+    { label: 'Exhibitions', value: '12', icon: Award },
+    { label: 'Years Experience', value: '8', icon: Camera },
+    { label: 'Awards Won', value: '25', icon: Heart },
   ];
 
   const expertise = [
