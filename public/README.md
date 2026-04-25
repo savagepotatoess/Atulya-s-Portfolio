@@ -1,0 +1,1 @@
+/* This folder is for static assets. Please upload your profile image here and rename it to atulya.png */
